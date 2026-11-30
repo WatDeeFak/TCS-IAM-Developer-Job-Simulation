@@ -1,0 +1,9 @@
+# Office temporary files
+~$*.docx
+~$*.pptx
+*.tmp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
